@@ -1,0 +1,9 @@
+name,age,gender,score,passed
+Alice,20,Female,85,True
+Bob,22,Male,76,True
+Charlie,21,Male,58,False
+Diana,19,Female,92,True
+Eve,23,Female,67,True
+Frank,20,Male,45,False
+Grace,21,Female,88,True
+Henry,22,Male,73,True

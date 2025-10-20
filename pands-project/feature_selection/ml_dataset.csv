@@ -1,0 +1,11 @@
+id,age,income,education,work_experience,purchase
+1,28,55000,bachelor,3,False
+2,45,120000,master,15,True
+3,33,80000,bachelor,7,True
+4,17,20000,high_school,0,False
+5,58,150000,phd,22,True
+6,120,95000,master,30,False
+7,36,75000,bachelor,10,True
+8,29,62000,master,4,False
+9,65,110000,phd,28,True
+10,41,88000,bachelor,12,True
