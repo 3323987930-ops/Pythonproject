@@ -207,7 +207,7 @@ for split in (0.0458, 0.1298, 0.2873, 0.9040):
     plt.plot([split, split], [-0.2, 1], "k:", linewidth=1)
 plt.text(0.3, 0.5, "Depth=2", fontsize=13)
 plt.title("max_depth=3", fontsize=14)
-plt.show()
+
 
 # 对比树的叶子节点个数对结果的影响
 tree_reg1 = DecisionTreeRegressor(random_state=42)
